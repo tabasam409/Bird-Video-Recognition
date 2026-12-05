@@ -1,35 +1,37 @@
-﻿# 🐦 Bird Species Recognition from Video using YOLOv8
+﻿# 🐦 Bird Video Recognition with YOLOv8
 
-## Description
-A real-time bird species recognition system that detects and identifies birds from video footage using the YOLOv8 object detection model by Ultralytics.
+![Python](https://img.shields.io/badge/Python-3.8+-3776AB?logo=python&logoColor=white)
+![YOLOv8](https://img.shields.io/badge/YOLOv8-Ultralytics-00FFFF?logo=yolo&logoColor=black)
+![OpenCV](https://img.shields.io/badge/OpenCV-4.8+-5C3EE8?logo=opencv&logoColor=white)
+![License](https://img.shields.io/badge/License-MIT-green.svg)
 
-## Technologies Used
-- Python
-- YOLOv8 (Ultralytics)
-- OpenCV
-- NumPy
-- Jupyter Notebook
+An automated bird detection and recognition pipeline for video footage built using **Ultralytics YOLOv8** and **OpenCV**.
 
-## How to Run
-1. Clone the repository:
-   ```
-   git clone https://github.com/tabasam409/Bird-Video-Recognition.git
-   cd Bird-Video-Recognition
-   ```
-2. Install dependencies:
-   ```
-   pip install ultralytics opencv-python numpy jupyter
-   ```
-3. Open the notebook:
-   ```
-   jupyter notebook Bird_vedio_recongntion.ipynb
-   ```
+![Bird Detection Preview](different.png)
 
-## Project Structure
-- `Bird_vedio_recongntion.ipynb` - Main notebook with YOLOv8 bird detection code
-- `Birds.mp4` - Sample bird video for testing
-- `yolov8n.pt` - YOLOv8 nano pre-trained model
-- `different.png` - Detection result sample
+## ✨ Features
+- Frame-by-frame bird detection on video input (Birds.mp4) using pre-trained yolov8n.pt
+- Fast inference suitable for real-time wildlife monitoring experiments
+- Visual detection previews and bounding-box rendering
 
-## Author
-**tabasam409**
+## 🛠️ Project Structure
+`	ext
+Bird-Video-Recognition/
+├── Bird_vedio_recongntion.ipynb  # YOLOv8 video detection notebook
+├── Birds.mp4                     # Sample bird test video
+├── yolov8n.pt                    # YOLOv8 nano weights
+├── different.png                 # Sample detection output
+├── requirements.txt              # Python dependencies
+└── LICENSE                       # MIT License
+`
+
+## 🚀 Getting Started
+`ash
+git clone https://github.com/tabasam409/Bird-Video-Recognition.git
+cd Bird-Video-Recognition
+pip install -r requirements.txt
+jupyter notebook Bird_vedio_recongntion.ipynb
+`
+
+## 👤 Author
+**Tabasam Imdad** — [GitHub](https://github.com/tabasam409)
